@@ -43,6 +43,9 @@ EPSS Score: {epss_score}
 """
     return response
 
-if __name__ == "__main__":
-    # Initialize and run the server
+def main():
+    """Main entry point for the MCP server."""
     mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()
